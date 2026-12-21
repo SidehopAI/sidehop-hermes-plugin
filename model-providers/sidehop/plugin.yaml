@@ -1,0 +1,11 @@
+name: sidehop-provider
+kind: model-provider
+version: 1.0.0
+description: Sidehop models (GLM, DeepSeek, Kimi, MiniMax, Qwen, Gemma, GPT OSS and uncensored variants) via the OpenAI-compatible API
+author: Sidehop
+requires_hermes: ">=0.21.5"
+requires_env:
+  - name: SIDEHOP_API_KEY
+    description: Sidehop API key
+    url: https://sidehop.com/dashboard/keys/
+    secret: true
