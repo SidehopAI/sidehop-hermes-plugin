@@ -15,7 +15,7 @@ Create the key at [sidehop.com/dashboard/keys](https://sidehop.com/dashboard/key
 Before the catalog entry is merged, install from GitHub instead:
 
 ```bash
-hermes plugins install <owner>/sidehop-hermes-plugin/model-providers/sidehop
+hermes plugins install SidehopAI/sidehop-hermes-plugin/model-providers/sidehop
 ```
 
 Then `hermes model` and pick **Sidehop**.
